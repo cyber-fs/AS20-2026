@@ -6,5 +6,5 @@ chmod +x script.sh
 ```
 ./script.sh
 ```
-#Skärmbild
+# Skärmbild
 ![Skärmdump](dump.png)
